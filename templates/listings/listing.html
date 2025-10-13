@@ -1,4 +1,9 @@
-{% extends 'base.html' %} {% load humanize %} {% block content %} {% load static %}
+{% extends 'base.html' %}
+{% comment %} load humanize {% endcomment %}
+{% load humanize %}
+<!--block title-->
+{% block title %} | {{listing.title}} {% endblock title %}
+{% block content %} {% load static %}
     <section id="showcase-inner" class="py-5 text-white">
       <div class="container">
         <div class="row text-center">
